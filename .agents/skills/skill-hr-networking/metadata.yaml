@@ -1,0 +1,12 @@
+version: 1.0
+name: skill-hr-networking
+description: Genera mensajes profesionales de networking para LinkedIn destinados a recruiters y headhunters
+tags:
+  - linkedin
+  - networking
+  - professional-writing
+  - career-development
+  - hr
+author: Sebastian Rolando
+created: "2026-05-20"
+updated: "2026-05-20"

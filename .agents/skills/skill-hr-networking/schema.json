@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "skill-hr-networking",
+  "description": "Schema for the skill-hr-networking skill parameters (optional, for external tooling integration)",
+  "properties": {
+    "recruiter_name": {
+      "type": "string",
+      "description": "First name of the recruiter (mandatory)"
+    },
+    "recruiter_surname": {
+      "type": "string",
+      "description": "Last name of the recruiter (mandatory)"
+    },
+    "recruiter_about": {
+      "type": "string",
+      "description": "About section text from the recruiter's LinkedIn profile (mandatory)"
+    },
+    "recruiter_current_role": {
+      "type": "string",
+      "description": "Current position and company of the recruiter (mandatory)"
+    },
+    "recruiter_type": {
+      "type": "string",
+      "enum": ["internal", "consultancy", "independent"],
+      "description": "Type of recruiter: internal (company), consultancy (agency), or independent (freelance)"
+    },
+    "additional_context": {
+      "type": "string",
+      "description": "Optional additional context about the recruiter or opportunity"
+    },
+    "output_path": {
+      "type": "string",
+      "description": "Optional custom output path. Defaults to Networking/hr-outputs/"
+    }
+  },
+  "required": ["recruiter_name", "recruiter_surname", "recruiter_about", "recruiter_current_role", "recruiter_type"]
+}

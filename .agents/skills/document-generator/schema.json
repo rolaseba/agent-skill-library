@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "document-generator",
+  "description": "Schema for the document-generator skill parameters (optional, for external tooling integration)",
+  "properties": {
+    "project_path": {
+      "type": "string",
+      "description": "Path to the project directory containing the /ingest/ folder with sources"
+    },
+    "stage": {
+      "type": "string",
+      "enum": ["ingestion", "structure", "writing", "densification", "refinement", "formatting"],
+      "description": "Specific pipeline stage to execute (optional - skill uses document_state.md to track progress)"
+    },
+    "config": {
+      "type": "object",
+      "properties": {
+        "verbose": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show processing details"
+        },
+        "densification_iterations": {
+          "type": "integer",
+          "default": 3,
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Number of iterations in densification stage"
+        }
+      }
+    }
+  },
+  "required": ["project_path"]
+}

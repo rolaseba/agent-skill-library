@@ -1,0 +1,74 @@
+schema_version: 1
+library:
+  name: agent-skill-library
+  description: Reusable AI agent skills written primarily in Markdown.
+  maintainer: Sebastian Rolando
+  license: MIT
+  conventions: conventions.md
+  skills_root: .agents/skills
+
+skills:
+  - id: document-generator
+    name: document-generator
+    display_name: Technical Document Generator
+    version: "1.0"
+    status: stable
+    path: .agents/skills/document-generator
+    entrypoint: .agents/skills/document-generator/SKILL.md
+    metadata: .agents/skills/document-generator/metadata.yaml
+    schema: .agents/skills/document-generator/schema.json
+    description: Iterative system for generating unified technical documents from multiple sources.
+    tags:
+      - document-generation
+      - pipeline
+      - markdown
+      - pdf-processing
+      - knowledge-management
+      - technical-writing
+    resources:
+      prompts: .agents/skills/document-generator/prompts
+      references: .agents/skills/document-generator/references
+      templates: .agents/skills/document-generator/templates
+    author: Sebastian Rolando
+    created: "2026-05-20"
+    updated: "2026-05-20"
+
+  - id: cv-fit
+    name: cv-fit
+    display_name: CV Fit Optimizer
+    version: "1.0"
+    status: stable
+    path: .agents/skills/cv-fit
+    entrypoint: .agents/skills/cv-fit/SKILL.md
+    metadata: .agents/skills/cv-fit/metadata.yaml
+    schema: .agents/skills/cv-fit/schema.json
+    description: Optimize your CV for a specific job description to create strategic fit reports, cover letters, and optimization recommendations.
+    tags:
+      - cv-optimization
+      - career-development
+      - job-search
+      - cover-letter
+      - resume
+    author: Sebastian Rolando
+    created: "2026-05-20"
+    updated: "2026-05-20"
+
+  - id: skill-hr-networking
+    name: skill-hr-networking
+    display_name: HR Networking Message Generator
+    version: "1.0"
+    status: stable
+    path: .agents/skills/skill-hr-networking
+    entrypoint: .agents/skills/skill-hr-networking/SKILL.md
+    metadata: .agents/skills/skill-hr-networking/metadata.yaml
+    schema: .agents/skills/skill-hr-networking/schema.json
+    description: Genera mensajes profesionales de networking para LinkedIn destinados a recruiters y headhunters.
+    tags:
+      - linkedin
+      - networking
+      - professional-writing
+      - career-development
+      - hr
+    author: Sebastian Rolando
+    created: "2026-05-20"
+    updated: "2026-05-20"

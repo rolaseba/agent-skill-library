@@ -1,0 +1,13 @@
+version: 1.0
+name: document-generator
+description: Iterative system for generating unified technical documents from multiple sources
+tags:
+  - document-generation
+  - pipeline
+  - markdown
+  - pdf-processing
+  - knowledge-management
+  - technical-writing
+author: Sebastian Rolando
+created: "2026-05-20"
+updated: "2026-05-20"

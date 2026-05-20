@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "cv-fit",
+  "description": "Schema for the cv-fit skill parameters (optional, for external tooling integration)",
+  "properties": {
+    "job_description_path": {
+      "type": "string",
+      "description": "Path to the job description markdown file (mandatory)"
+    },
+    "cv_path": {
+      "type": "string",
+      "description": "Optional path to custom CV file. If not provided, the skill auto-selects based on job description language (Spanish or English)"
+    },
+    "output_suffix": {
+      "type": "string",
+      "default": "-fit",
+      "description": "Suffix for the output filename (default: -fit)"
+    }
+  },
+  "required": ["job_description_path"]
+}
